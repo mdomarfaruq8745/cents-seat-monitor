@@ -35,6 +35,15 @@
     "available": false,
     "seats": 0
   },
+  "CENT@HOME|UNIVERSITÀ CA' FOSCARI VENEZIA|VENEZIA|17/12/2026|11/12/2026": {
+    "format": "CENT@HOME",
+    "university": "Università Ca' Foscari Venezia",
+    "city": "VENEZIA",
+    "deadline": "11/12/2026",
+    "date": "17/12/2026",
+    "available": false,
+    "seats": 0
+  },
   "CENT@HOME|SAPIENZA UNIVERSITÀ DI ROMA|ROMA|12/01/2027|06/01/2027": {
     "format": "CENT@HOME",
     "university": "Sapienza Università di Roma",
