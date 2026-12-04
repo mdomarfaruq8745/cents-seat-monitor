@@ -15,7 +15,7 @@
     "deadline": "11/12/2026",
     "date": "17/12/2026",
     "available": true,
-    "seats": 1
+    "seats": 4
   },
   "CENT@HOME|SAPIENZA UNIVERSITÀ DI ROMA|ROMA|17/12/2026|11/12/2026": {
     "format": "CENT@HOME",
@@ -70,5 +70,14 @@
     "date": "12/01/2027",
     "available": false,
     "seats": 0
+  },
+  "CENT@UNI|POLITECNICO DI TORINO|TASHKENT|12/01/2027|06/01/2027": {
+    "format": "CENT@UNI",
+    "university": "Politecnico di Torino",
+    "city": "TASHKENT",
+    "deadline": "06/01/2027",
+    "date": "12/01/2027",
+    "available": true,
+    "seats": 10
   }
 }
