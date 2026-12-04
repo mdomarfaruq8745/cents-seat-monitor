@@ -14,8 +14,8 @@
     "city": "MESSINA",
     "deadline": "11/12/2026",
     "date": "17/12/2026",
-    "available": false,
-    "seats": 0
+    "available": true,
+    "seats": 1
   },
   "CENT@HOME|SAPIENZA UNIVERSITÀ DI ROMA|ROMA|17/12/2026|11/12/2026": {
     "format": "CENT@HOME",
@@ -30,6 +30,15 @@
     "format": "CENT@HOME",
     "university": "Politecnico di Milano",
     "city": "MILANO",
+    "deadline": "11/12/2026",
+    "date": "17/12/2026",
+    "available": false,
+    "seats": 0
+  },
+  "CENT@HOME|UNIVERSITÀ DEGLI STUDI DI PADOVA|PADOVA|17/12/2026|11/12/2026": {
+    "format": "CENT@HOME",
+    "university": "Università degli studi di Padova",
+    "city": "PADOVA",
     "deadline": "11/12/2026",
     "date": "17/12/2026",
     "available": false,
