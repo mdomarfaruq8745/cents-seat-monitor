@@ -15,7 +15,7 @@
     "deadline": "11/12/2026",
     "date": "17/12/2026",
     "available": true,
-    "seats": 4
+    "seats": 2
   },
   "CENT@HOME|SAPIENZA UNIVERSITÀ DI ROMA|ROMA|17/12/2026|11/12/2026": {
     "format": "CENT@HOME",
@@ -77,7 +77,7 @@
     "city": "TASHKENT",
     "deadline": "06/01/2027",
     "date": "12/01/2027",
-    "available": true,
-    "seats": 10
+    "available": false,
+    "seats": 0
   }
 }
