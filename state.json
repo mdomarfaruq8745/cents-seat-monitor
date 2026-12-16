@@ -62,6 +62,15 @@
     "available": false,
     "seats": 0
   },
+  "CENT@HOME|POLITECNICO DI MILANO|MILANO|12/01/2027|06/01/2027": {
+    "format": "CENT@HOME",
+    "university": "Politecnico di Milano",
+    "city": "MILANO",
+    "deadline": "06/01/2027",
+    "date": "12/01/2027",
+    "available": false,
+    "seats": 0
+  },
   "CENT@UNI|UNIVERSITA' DEGLI STUDI DI TRIESTE|TRIESTE|12/01/2027|06/01/2027": {
     "format": "CENT@UNI",
     "university": "Universita' Degli Studi di Trieste",
