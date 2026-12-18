@@ -17,6 +17,15 @@
     "available": false,
     "seats": 0
   },
+  "CENT@HOME|UNIVERSITÀ DEGLI STUDI DI BRESCIA|BRESCIA|12/01/2027|06/01/2027": {
+    "format": "CENT@HOME",
+    "university": "Università degli studi di Brescia",
+    "city": "BRESCIA",
+    "deadline": "06/01/2027",
+    "date": "12/01/2027",
+    "available": false,
+    "seats": 0
+  },
   "CENT@UNI|UNIVERSITA' DEGLI STUDI DI TRIESTE|TRIESTE|12/01/2027|06/01/2027": {
     "format": "CENT@UNI",
     "university": "Universita' Degli Studi di Trieste",
